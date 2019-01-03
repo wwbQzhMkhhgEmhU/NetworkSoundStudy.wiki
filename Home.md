@@ -1,1 +1,3 @@
-Welcome to the NetworkSoundStudy wiki!
+ネットワークサウンド調査
+# 目的
+Windows上のデスクトップサウンド出力をネットワーク経由で、Android端末から出力する方法の調査(学習)メモ
